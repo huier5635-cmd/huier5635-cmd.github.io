@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="李奥科 (Aoke Li) — 浙江大学本科/人工智能硕士拟录取，专注昇腾 NPU &amp; 国产 GPU 大模型推理与算子优化、异步多智能体强化学习（MARL）及安全边界 AI Agent。">
+  <meta property="og:title" content="李奥科 (Aoke Li) — AI Infra · 异构算子优化 · 异步 MARL">
+  <meta property="og:description" content="浙江大学本科 3/71 → AI 硕士拟录取 · Ascend/vLLM-Ascend 极限优化 · PE-Span-HAPPO · Universal Cup 全球 #18 · 华为双赛获奖">
+  <meta property="og:type" content="website">
+  <title>李奥科 (Aoke Li) — AI Infra · 异构算子优化 · 多智能体强化学习</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230b4f9c'/%3E%3Cstop offset='100%25' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='26' font-weight='700'%3EAL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">AL</span>
+        <span id="brand-name">李奥科 · Aoke Li</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#education" id="nav-about">教育与方向</a>
+        <a href="#projects" id="nav-projects">核心项目</a>
+        <a href="#opensource" id="nav-oss">开源贡献</a>
+        <a href="#awards" id="nav-awards">荣誉与战绩</a>
+        <a href="#skills" id="nav-skills">技术栈</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="print-btn" title="Print / Save as PDF">导出 PDF</button>
+        <button type="button" class="icon-btn" id="lang-toggle" title="Switch Language">EN</button>
+        <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow" id="hero-eyebrow"></div>
+          <h1 id="hero-name">李奥科<span class="hero-en-name">Aoke Li</span></h1>
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+          <p class="hero-bio" id="hero-bio"></p>
+          <div class="hero-links" id="hero-links"></div>
+        </div>
+        <aside class="profile-card" aria-label="Profile Summary">
+          <div class="monogram-frame" aria-hidden="true">AL</div>
+          <ul class="profile-meta" id="profile-meta"></ul>
+        </aside>
+      </div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </section>
+
+    <!-- Education & Interests -->
+    <section class="section" id="education">
+      <div class="section-head">
+        <h2><span class="section-index">01</span><span id="sec-edu-title">教育背景与研究方向</span></h2>
+        <span class="section-note" id="sec-edu-note"></span>
+      </div>
+      <div class="two-col">
+        <div class="card" id="edu-list"></div>
+        <div class="card">
+          <div class="interest-list" id="interest-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2><span class="section-index">02</span><span id="sec-proj-title">核心项目与工程实绩</span></h2>
+        <span class="section-note" id="sec-proj-note"></span>
+      </div>
+      <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Project Categories"></div>
+      <div class="project-list" id="project-list"></div>
+    </section>
+
+    <!-- Open Source -->
+    <section class="section" id="opensource">
+      <div class="section-head">
+        <h2><span class="section-index">03</span><span id="sec-oss-title">可核验开源贡献与代码仓</span></h2>
+        <span class="section-note" id="sec-oss-note"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="oss-table">
+          <thead>
+            <tr>
+              <th>Repository</th>
+              <th>Type</th>
+              <th>Contribution Summary</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody id="oss-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="section" id="awards">
+      <div class="section-head">
+        <h2><span class="section-index">04</span><span id="sec-awards-title">奖项荣誉与代表性榜单战绩</span></h2>
+        <span class="section-note" id="sec-awards-note"></span>
+      </div>
+      <div class="awards-grid">
+        <div class="card">
+          <h3 class="award-group-title" id="awards-official-title"></h3>
+          <ul class="award-list" id="awards-official-list"></ul>
+        </div>
+        <div class="card">
+          <h3 class="award-group-title" id="awards-standings-title"></h3>
+          <ul class="award-list" id="awards-standings-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <h2><span class="section-index">05</span><span id="sec-skills-title">技术栈与工程能力矩阵</span></h2>
+        <span class="section-note" id="sec-skills-note"></span>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <footer class="footer">
+      <span id="footer-left"></span>
+      <span id="footer-right"></span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
