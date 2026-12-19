@@ -6,57 +6,51 @@
 const PROFILE_DATA = {
   zh: {
     pageTitle: "李奥科 (Aoke Li) — AI Infra · 异构算子优化 · 多智能体强化学习",
-    brandName: "李奥科 · Aoke Li",
+    brandName: "Aoke Li",
     nav: {
-      about: "教育与方向",
+      about: "教育背景",
       projects: "核心项目",
       oss: "开源贡献",
-      awards: "荣誉与战绩",
+      awards: "奖项荣誉",
       skills: "技术栈",
       print: "导出 PDF",
       langLabel: "EN"
     },
     hero: {
-      eyebrow: "浙江大学 2023级本科 · 2027级人工智能硕士拟录取",
+      eyebrow: "浙江大学 · 2027 级人工智能硕士拟录取",
       name: "李奥科",
       enName: "Aoke Li",
-      subtitle: "AI Systems & 推理/算子优化工程师 · 异步多智能体强化学习（MARL）与可信 Agent 研究者",
-      bio: "浙江大学海洋学院海洋工程与技术专业本科生（专业排名 <strong>3/71</strong>，学年 GPA <strong>4.15</strong>，辅修 <strong>AI+X</strong>），已推免拟录取为浙江大学 2027 级人工智能硕士研究生。长期深耕<strong>昇腾 Ascend NPU / 国产 GPU 大模型推理与底层算子极限优化</strong>、<strong>异步多智能体强化学习信用分配理论</strong>以及<strong>安全边界 AI Agent 与高性能组合优化</strong>，具备从底层硬件微架构（Cube/Vector 流水、HCCS 双芯通信、Triton-Ascend/Ascend C）到顶会算法建模与端到端工程交付的全栈实战能力。",
-      btnGithub: "GitHub @huier5635-cmd",
-      btnGitcode: "GitCode @huier325",
+      subtitle: "AI 系统与推理优化 · 多智能体强化学习",
+      bio: "我在浙江大学学习海洋工程与技术，辅修 AI+X。我为昇腾 NPU 和国产 GPU 优化大模型推理与算子，也研究如何衡量异步协作中每个智能体的贡献。",
+      btnGithub: "GitHub",
+      btnGitcode: "GitCode",
       btnEmail: "3230105635@zju.edu.cn",
       copiedToast: "已复制邮箱：3230105635@zju.edu.cn",
-      meta: [
-        "浙江大学 · 杭州 / 舟山",
-        "海工本科 (2023–2027) → AI 硕士 (2027 级)",
-        "主力方向：AI Infra / MARL / AI Agent",
-        "常用 ID：huier325 · huier5635-cmd · 和光"
-      ],
       kpis: [
-        { value: "3 / 71", accent: "", label: "浙江大学本科专业 & 综合排名（Top 4.2%，GPA 4.15）" },
-        { value: "2.98×", accent: "/ 48.46×", label: "昇腾 A3 大模型单并发加速 / 稀疏算子相对 torch_npu 加速" },
-        { value: "#18", accent: "/ 1,007", label: "2026 Universal Cup 全球 Top 1.8% · 华为双赛正式获奖" },
-        { value: "15+", accent: "PRs / Repos", label: "Ascend/model-agent · cann/ops-sparse · ANOLISA 等开源贡献" }
+        { value: "3", accent: "/ 71", label: "专业排名 · GPA 4.15" },
+        { value: "2.98", accent: "×", label: "昇腾 A3 单并发推理加速" },
+        { value: "48.46", accent: "×", label: "稀疏算子最高加速 · FP32" },
+        { value: "#18", accent: "/ 1,007", label: "Universal Cup 全球排名" }
       ]
     },
     sections: {
-      edu: { title: "教育背景与研究方向", note: "物理系统直觉 × 底层算力系统 × 强化学习与智能体" },
-      projects: { title: "核心项目与工程实绩", note: "所有数据均为真机实测、官方评测或公开提交可核验记录" },
-      oss: { title: "可核验开源贡献与代码仓", note: "点击链接可直接审查 PR 与源码质量" },
-      awards: { title: "奖项荣誉与代表性榜单战绩", note: "严格区分已获官方奖项与公开评测榜单里程碑" },
-      skills: { title: "技术栈与工程能力矩阵", note: "覆盖底层芯片核开发、推理引擎、理论建模与验证交付" }
+      edu: { title: "教育与研究方向", note: "" },
+      projects: { title: "精选项目", note: "" },
+      oss: { title: "开源贡献", note: "" },
+      awards: { title: "奖项与排名", note: "" },
+      skills: { title: "技术栈", note: "" },
     },
     education: [
       {
         upcoming: true,
-        school: "浙江大学（Zhejiang University）· 海洋学院",
-        period: "2027.09 – 预计",
+        school: "浙江大学 · 海洋学院",
+        period: "预计 2027.09 入学",
         degree: "人工智能 · 工学硕士研究生（推免拟录取）",
         desc: "推免复试总分 90，拟选导师马东方教授。研究聚焦具身智能与无人系统智能决策、多智能体协同强化学习以及高效 AI 推理系统。"
       },
       {
         upcoming: false,
-        school: "浙江大学（Zhejiang University）· 海洋学院",
+        school: "浙江大学 · 海洋学院",
         period: "2023.09 – 2027.06",
         degree: "海洋工程与技术（海洋装备与无人系统方向）· 工学学士 ｜ 辅修 AI+X",
         desc: "专业成绩排名 3/71、综合考评排名 3/71（前 4.2%），学年 GPA 4.15，43 门必修课全部通过；CET-6 530。获国家励志奖学金、东方电缆海洋创新奖学金；完成光纤 SPR 盐度传感器 SRTP 科研并推进异步 MARL 信用分配毕设与顶会手稿。"
@@ -343,7 +337,7 @@ const PROFILE_DATA = {
         context: "浙江大学 SRTP 结项 · 湿地遥感生态建模 · 知乎黑客松 S3 独立全栈产品",
         metrics: [
           { k: "本科 SRTP 项目", v: "顺利结项 (光纤 SPR 传感)" },
-          { k: "海洋航行器大赛", v: "长三角赛区三等奖" },
+          { k: "海洋航行器大赛", v: "长三角赛区特等奖" },
           { k: "知乎黑客松 S3", v: "端侧识别 + 规则引擎上线" }
         ],
         bullets: [
@@ -452,8 +446,8 @@ const PROFILE_DATA = {
         {
           name: "第十五届全国海洋航行器设计与制作大赛",
           sub: "海洋装备与无人系统软硬件综合设计与制作",
-          tier: "长三角赛区三等奖",
-          tierClass: "tier-teal"
+          tier: "长三角赛区特等奖",
+          tierClass: "tier-gold"
         }
       ],
       standingsTitle: "代表性国际/行业赛事榜单与里程碑",
@@ -510,13 +504,13 @@ const PROFILE_DATA = {
     ],
     footer: {
       left: "© 2026 李奥科 (Aoke Li) · 浙江大学",
-      right: "面向 Mentor 评审构建 · 所有指标与链接均基于真实工程与公开提交 · 更新于 2026.12"
+      right: "2026.12"
     }
   },
 
   en: {
     pageTitle: "Aoke Li (李奥科) — AI Systems · NPU/GPU Kernels · Asynchronous MARL",
-    brandName: "Aoke Li · 李奥科",
+    brandName: "Aoke Li",
     nav: {
       about: "Education",
       projects: "Projects",
@@ -527,34 +521,28 @@ const PROFILE_DATA = {
       langLabel: "中文"
     },
     hero: {
-      eyebrow: "Zhejiang University B.Eng. (2023–2027) · Incoming M.Eng. in AI (2027)",
+      eyebrow: "Zhejiang University · M.Eng. in AI, provisional admission for 2027",
       name: "Aoke Li",
       enName: "李奥科",
-      subtitle: "AI Systems & Kernel/Inference Optimization Engineer · Asynchronous MARL & Safety-Bounded Agent Researcher",
-      bio: "Undergraduate in Ocean Engineering & Technology (Unmanned Systems track, Minor in <strong>AI+X</strong>) at Zhejiang University, ranked <strong>3/71</strong> (Top 4.2%, GPA <strong>4.15</strong>), admitted via recommendation to ZJU's 2027 M.Eng. program in Artificial Intelligence. My work spans <strong>lossless LLM/multimodal inference & Ascend C / Triton-Ascend kernel optimization</strong>, <strong>polling-invariant credit assignment in asynchronous MARL</strong>, and <strong>safety-bounded AI agents & high-performance combinatorial optimization</strong>.",
-      btnGithub: "GitHub @huier5635-cmd",
-      btnGitcode: "GitCode @huier325",
+      subtitle: "AI Systems · Inference · Multi-Agent RL",
+      bio: "I study Ocean Engineering at Zhejiang University with a minor in AI+X. I optimize LLM inference and kernels on Ascend NPUs and Chinese GPUs, and study credit assignment in asynchronous multi-agent systems.",
+      btnGithub: "GitHub",
+      btnGitcode: "GitCode",
       btnEmail: "3230105635@zju.edu.cn",
       copiedToast: "Email copied: 3230105635@zju.edu.cn",
-      meta: [
-        "Zhejiang University · Hangzhou / Zhoushan, China",
-        "B.Eng. Ocean Eng. (2023–2027) → M.Eng. AI (2027)",
-        "Focus: AI Infra · MARL · Safety-Bounded Agents",
-        "Handles: huier325 · huier5635-cmd · Heguang"
-      ],
       kpis: [
-        { value: "3 / 71", accent: "", label: "Academic & Comprehensive Rank at ZJU (Top 4.2%, GPA 4.15)" },
-        { value: "2.98×", accent: "/ 48.46×", label: "Atlas A3 LLM Single-Req Speedup / Sparse Kernel vs. torch_npu" },
-        { value: "#18", accent: "/ 1,007", label: "Universal Cup Winter 2026 (Top 1.8%) · Dual Huawei Awards" },
-        { value: "15+", accent: "PRs / Repos", label: "Contributions to Ascend/model-agent, cann/ops-sparse & ANOLISA" }
+        { value: "3", accent: "/ 71", label: "Major rank · GPA 4.15" },
+        { value: "2.98", accent: "×", label: "Atlas A3 inference speedup" },
+        { value: "48.46", accent: "×", label: "Peak FP32 kernel speedup" },
+        { value: "#18", accent: "/ 1,007", label: "Universal Cup worldwide" }
       ]
     },
     sections: {
-      edu: { title: "Education & Research Interests", note: "Physical systems intuition × hardware-aware AI systems × RL theory" },
-      projects: { title: "Selected Projects & Engineering Impact", note: "Every metric is backed by hardware profiling, official evaluation, or public PRs" },
-      oss: { title: "Verifiable Open-Source Contributions", note: "Direct links to upstream pull requests and public repositories" },
-      awards: { title: "Honors, Awards & Competitive Standings", note: "Distinguishing formal awards from verified leaderboard milestones" },
-      skills: { title: "Technical Stack & Engineering Discipline", note: "Full-stack execution from NPU/SIMD microarchitecture to research manuscripts" }
+      edu: { title: "Education & Research", note: "" },
+      projects: { title: "Selected Projects", note: "" },
+      oss: { title: "Open Source", note: "" },
+      awards: { title: "Honors & Rankings", note: "" },
+      skills: { title: "Skills", note: "" },
     },
     education: [
       {
@@ -853,7 +841,7 @@ const PROFILE_DATA = {
         context: "ZJU SRTP Completed · Remote-Sensing Ecological Modeling · Zhihu Hackathon S3",
         metrics: [
           { k: "ZJU SRTP", v: "Completed (Optical SPR Sensor)" },
-          { k: "Marine Vehicle Contest", v: "Yangtze Delta 3rd Prize" },
+          { k: "Marine Vehicle Contest", v: "Grand Prize · Yangtze River Delta" },
           { k: "Zhihu Hackathon S3", v: "On-Device OCR + Rule Engine" }
         ],
         bullets: [
@@ -962,8 +950,8 @@ const PROFILE_DATA = {
         {
           name: "15th National Marine Vehicle Design & Production Contest",
           sub: "Hardware-software integrated unmanned marine vehicle engineering",
-          tier: "Regional 3rd Prize",
-          tierClass: "tier-teal"
+          tier: "Grand Prize · Yangtze River Delta",
+          tierClass: "tier-gold"
         }
       ],
       standingsTitle: "Verified Competitive Standings & Milestones",
@@ -1020,7 +1008,7 @@ const PROFILE_DATA = {
     ],
     footer: {
       left: "© 2026 Aoke Li (李奥科) · Zhejiang University",
-      right: "Built for Mentor Review · All metrics & links verified from real projects & public PRs · Updated Dec 2026"
+      right: "2026.12"
     }
   }
 };
@@ -1031,7 +1019,7 @@ let currentLang = localStorage.getItem("portfolio_lang") || "zh";
 let currentFilter = "all";
 let currentTheme =
   localStorage.getItem("portfolio_theme") ||
-  (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  "dark";
 
 const ICONS = {
   github: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>`,
@@ -1077,7 +1065,7 @@ function renderProjects(d) {
       const count =
         f.id === "all" ? d.projects.length : d.projects.filter((p) => p.category === f.id).length;
       const active = f.id === currentFilter ? "active" : "";
-      return `<button type="button" class="filter-btn ${active}" data-filter="${f.id}">${f.label}<span class="filter-count">${count}</span></button>`;
+      return `<button type="button" class="filter-btn ${active}" aria-pressed="${!!active}" data-filter="${f.id}">${f.label}<span class="filter-count">${count}</span></button>`;
     })
     .join("");
 
@@ -1085,6 +1073,7 @@ function renderProjects(d) {
     btn.addEventListener("click", () => {
       currentFilter = btn.getAttribute("data-filter");
       renderProjects(PROFILE_DATA[currentLang]);
+      filterBar.querySelector(".active").focus({preventScroll:true});
     });
   });
 
@@ -1110,7 +1099,7 @@ function renderProjects(d) {
         : "";
 
       return `
-        <article class="project-card ${p.featured ? "featured" : ""}">
+        <article id="${p.id}" class="project-card ${p.featured ? "featured" : ""}">
           <div class="project-top">
             <div class="project-title-wrap">
               <span class="badge ${p.badgeClass}">${p.badge}</span>
@@ -1120,7 +1109,7 @@ function renderProjects(d) {
           </div>
           <div class="project-context">${p.context}</div>
           <div class="metric-strip num">${metricsHtml}</div>
-          <ul class="project-bullets">${bulletsHtml}</ul>
+          <details><summary>${currentLang === "zh" ? "技术细节" : "Technical details"}</summary><ul class="project-bullets">${bulletsHtml}</ul></details>
           <div class="project-footer">
             <div class="tag-row">${tagsHtml}</div>
             ${linksHtml}
@@ -1166,11 +1155,6 @@ function renderAll() {
       window.location.href = `mailto:${email}`;
     }
   });
-
-  const metaIcons = [ICONS.pin, ICONS.cap, ICONS.cpu, ICONS.tag];
-  document.getElementById("profile-meta").innerHTML = d.hero.meta
-    .map((m, i) => `<li>${metaIcons[i]}<span>${m}</span></li>`)
-    .join("");
 
   document.getElementById("kpi-grid").innerHTML = d.hero.kpis
     .map(
@@ -1319,3 +1303,23 @@ document.addEventListener("DOMContentLoaded", () => {
     window.print();
   });
 });
+
+window.addEventListener("beforeprint", () => {
+  document.querySelectorAll("details:not([open])").forEach(el => {
+    el.dataset.print = "true";
+    el.open = true;
+  });
+});
+window.addEventListener("afterprint", () => {
+  document.querySelectorAll("details[data-print]").forEach(el => {
+    el.open = false;
+    delete el.dataset.print;
+  });
+});
+const anchors = [...document.querySelectorAll(".nav-links a")];
+function highlightSection() {
+  const active = anchors.filter(a => document.querySelector(a.hash).getBoundingClientRect().top <= 130).pop();
+  anchors.forEach(a => a.classList.toggle("current", a === active));
+}
+window.addEventListener("scroll", highlightSection, {passive:true});
+highlightSection();
