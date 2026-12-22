@@ -93,8 +93,8 @@ const PROFILE_DATA = {
         id: "jev-decision-opt",
         featured: true,
         category: "infra",
-        badge: "AI Infra · 开源 PR",
-        badgeClass: "badge-infra",
+        badge: "Clef-Omni · 调优赛道一等奖",
+        badgeClass: "badge-prize",
         title: "昇腾 Jev 开源决策模型双架构极限调优（Clef-Omni 30B-A3B & Sieve-31B-v3）",
         date: "2026.11",
         context: "Atlas A3 单卡双芯 (TP=2) · vLLM-Ascend · 原生 BF16 无损 · EvalScope 全量评测",
@@ -420,6 +420,13 @@ const PROFILE_DATA = {
       officialTitle: "已获正式奖项与奖学金",
       official: [
         {
+          name: "昇腾 Jev 决策模型适配与调优大赛",
+          sub: "Clef-Omni · 和光（huier325）",
+          tier: "调优赛道一等奖",
+          tierClass: "tier-gold",
+          featured: true
+        },
+        {
           name: "2026 华为嵌入式软件大赛（算法组赛道总决赛）",
           sub: "独立个人队 huier · 自动聚焦交互式优化算法（官方最高分 258,093，102/102 全曲线得分）",
           tier: "总决赛新光奖",
@@ -469,12 +476,6 @@ const PROFILE_DATA = {
           sub: "大规模推理请求内核图在线调度难题（GT-huier325，官方 PB 146,851,316）",
           tier: "实时榜 Top 4",
           tierClass: "tier-blue"
-        },
-        {
-          name: "昇腾 Jev 开源决策模型调优赛",
-          sub: "Clef-Omni (2.82×) & Sieve-31B-v3 (2.98×) 原生 BF16 全量无损优化，双模型社区 PR 提交",
-          tier: "双模型 2.8–3.0× 加速",
-          tierClass: "tier-teal"
         },
         {
           name: "太乙 Agentic OS 开源贡献赛",
@@ -597,8 +598,8 @@ const PROFILE_DATA = {
         id: "jev-decision-opt",
         featured: true,
         category: "infra",
-        badge: "AI Infra · Upstream PRs",
-        badgeClass: "badge-infra",
+        badge: "Clef-Omni · First Prize in Model Tuning",
+        badgeClass: "badge-prize",
         title: "Lossless BF16 Inference Optimization for Clef-Omni (30B-A3B MoE) & Sieve-31B-v3 on Atlas A3",
         date: "Nov 2026",
         context: "Atlas A3 Dual-Die (TP=2) · vLLM-Ascend · Native BF16 · Full EvalScope Certification",
@@ -924,6 +925,13 @@ const PROFILE_DATA = {
       officialTitle: "Official Awards & Scholarships",
       official: [
         {
+          name: "Ascend Jev Decision Model Adaptation and Tuning Competition",
+          sub: "Clef-Omni · 和光 (huier325)",
+          tier: "First Prize · Tuning Track",
+          tierClass: "tier-gold",
+          featured: true
+        },
+        {
           name: "2026 Huawei Embedded Software Challenge (Algorithm Finals)",
           sub: "Solo entry (huier) · Interactive camera autofocus solver (258,093 pts, 102/102 curves scored)",
           tier: "Finals New Light Award",
@@ -973,12 +981,6 @@ const PROFILE_DATA = {
           sub: "Online kernel-graph scheduling for large-scale inference requests (GT-huier325, 146,851,316 pts)",
           tier: "Live Top 4",
           tierClass: "tier-blue"
-        },
-        {
-          name: "Ascend Jev Open-Source Decision Model Tuning",
-          sub: "Lossless BF16 acceleration of Clef-Omni (2.82×) & Sieve-31B-v3 (2.98×) with upstream community PRs",
-          tier: "2.8–3.0× Lossless",
-          tierClass: "tier-teal"
         },
         {
           name: "Taiyi Agentic OS Open-Source Contribution",
@@ -1124,6 +1126,10 @@ function renderAll() {
   document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
   document.title = d.pageTitle;
 
+  document.getElementById("prize-label").textContent = currentLang === "zh"
+    ? "昇腾 Jev · Clef-Omni 调优赛道一等奖"
+    : "Clef-Omni · First Prize in Model Tuning";
+
   // Nav
   document.getElementById("brand-name").textContent = d.brandName;
   document.getElementById("nav-about").textContent = d.nav.about;
@@ -1243,7 +1249,7 @@ function renderAll() {
   document.getElementById("awards-official-list").innerHTML = d.awards.official
     .map(
       (a) => `
-      <li class="award-item">
+      <li class="award-item${a.featured ? " featured-award" : ""}">
         <div>
           <span class="award-name">${a.name}</span>
           <span class="award-sub">${a.sub}</span>

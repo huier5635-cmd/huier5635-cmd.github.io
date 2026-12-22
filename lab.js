@@ -22,6 +22,10 @@
     item.querySelector('summary').focus({preventScroll:true});
   }
   buttons.forEach((b,i)=>b.onclick=()=>openProject(i));
+  document.querySelector('.prize-link').onclick = event => {
+    event.preventDefault();
+    openProject(0);
+  };
   const T=window.THREE;
   let renderer;
   try {
